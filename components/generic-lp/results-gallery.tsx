@@ -184,7 +184,7 @@ export default function ResultsGallery() {
             Before &amp; After
           </div>
           <h2 className="mt-4 text-[26px] font-black leading-[1.18] tracking-[-0.02em] text-[#1f0a14] min-[400px]:text-[28px] sm:text-[38px]">
-            See What Changed And. <span className="text-[#6A113D]">Understand What Was Addressed.</span>
+            See What Changed and <span className="text-[#6A113D]">Understand What was Addressed.</span>
           </h2>
           <p className="mt-3 text-[15px] leading-[1.6] text-[#5b4450] sm:text-[16px]">
             Every body is different, and surgical outcomes vary from person to person. Explore patient before-and-after images to understand the types of concerns these procedures may address.
