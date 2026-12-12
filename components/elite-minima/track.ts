@@ -40,14 +40,9 @@ export function track(name: string, data?: Record<string, unknown>) {
     if (name === "lead_submit" && metaLead !== false) window.fbq("track", "Lead")
     if (name === "call_click" || name === "whatsapp_click") window.fbq("track", "Contact")
   }
-  // Every phone link on the site reports call_click, so hanging the Ads
-  // conversion here covers all of them without an onclick on each one.
-  //
   // No event_callback and no preventDefault, unlike Google's snippet: a `tel:`
   // link hands off to the dialler without unloading the page, so there is
   // nothing to wait for — and swallowing the click would stop the call.
-  if (name === "call_click") {
-    const sendTo = window.location.pathname === "/rhinoplasty" ? ADS_CONVERSIONS.rhinoplastyCall : ADS_CONVERSIONS.call
-    adsConversion(sendTo)
-  }
+  // Google Ads call reporting is handled once for every `tel:` link by
+  // CallConversionTracker, including links without a local `track` handler.
 }

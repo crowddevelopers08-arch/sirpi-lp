@@ -2,6 +2,7 @@ import type React from "react"
 import type { Metadata, Viewport } from "next"
 import { Lato } from "next/font/google"
 import "./globals.css"
+import CallConversionTracker from "@/components/elite-minima/CallConversionTracker"
 
 // Lato is the sole typeface for the Sirpi Aesthetics site, exposed as --font-lato.
 //
@@ -112,6 +113,7 @@ window.gtag_report_conversion = gtag_report_conversion;`,
           />
         </noscript>
         {/* End Google Tag Manager (noscript) */}
+        <CallConversionTracker />
         {children}
       </body>
     </html>
